@@ -10,7 +10,7 @@
 
 ### Assignment Objective:
 
-The purpose of this assignment is to develop a single page application along with session storage, using bootstrap and angular, which will allow the user to register,login and search for the nutrition values of any food item.And also to implement text to speech functionality.
+The purpose of this assignment is to develop an application using bootstrap and angular, which will allow the user to register, login and search for the nutrition values of any food item and also to maintain the track of registered and logged in users in local storage. The application will also provide feature of listening the text(food item) that user will enter to search nutrition values.
 
 ### Languages Used:
 
@@ -26,8 +26,7 @@ Bootstrap-4, Angular-7.2.3
 
 ### Introduction:
 
-The Nutrition application is a single page application to display the nutrition values of any searched food item. 
-The application will allow the user to register and login in to the application withe registered username and password.After login search option is available on the screen to search any food item.Then related nutrition values for that food item are displayed on screen.
+The Nutrition application is an application to display the nutrition values (calories, proteins, sugar content etc.) of any searched food item. The application will first ask user to register and login in to the application withe registered username and password. After login search option is available on the screen to search any food item.Then related nutrition values for that food item are displayed on screen. User can also listen the audio of text which he has entered in the search box.
 
 ### Design/Implementation:
 
@@ -41,27 +40,17 @@ In order to create a Angular project we have followed below steps:
 5. In order to run the default angular project run the command: ng-serve. It will build the app and will start the web server on port 4200. To open the application on browser we used URL: http://localhost:4200/
 5. Added login, register and nutrition components in project using command: **ng generate component login** , **ng generate component register** , **ng generate component nutrition**
 
-**Wireframe:**
-
-Before creating a UI of application we have created a draft wireframe.
-
-
 **UI Design:**
 
-The application is divide into 3 main components:
+The application is divide into 4 main components:
+1. Header/Footer
+We have created header and footer for the application. Header and footer will be same in all the pages. 
 
 1.Login:
- Once the application is deployed and runs it opens the login page, where we have an option to register if it is anew user. If the user is already registered the user can login with the registered user name and password.We are using session storage concept to save the registered values and fetching them during login.V
+Once the application is deployed and runs it opens the login page, where we have an option to register if it is a new user. If the user is already registered the user can login with the registered user name and password. We are using local storage to save the registered values and fetching them during login.
 
- Below is the screenshot of HTML and CSS code:
-In this weather.component.html file we have created the template for weather report and added validations, data binding.
-![HTML Code](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/HTML_Code1.png)
+Below is the screenshot of HTML and CSS code:
 
-![HTML Code](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/HTML_Code2.png)
-
-![CSS Code](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/CSS1.png)
-
-![CSS Code](https://github.com/NehaNavgale/CS5551_AdvanceSoftwareEngineering/blob/master/Documentation/Lab-2/CSS2.png)
 
 **Type Script Code:**
 

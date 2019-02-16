@@ -65,6 +65,7 @@ Once user has created his account successfully and logged in to the site he will
 ![Nutrition Page](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Nutrition_Page.png)
 
 Below is the screenshot of HTML and CSS code:
+
 **Login Page HTML**
 ![Login HTML](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Login_Page_HTML.png)
 **Login Page CSS**

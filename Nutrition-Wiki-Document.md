@@ -46,14 +46,16 @@ The application is divide into 4 main components:
 1. Header/Footer
 We have created header and footer for the application. Header and footer will be same in all the pages. 
 
-2. Register: This is the page where user has to create the account. Once user entered all the required details and click on Register button, all his/her details will be saved in local storage.
+2. Register: This is the page where user has to create the account. Once user entered all the required details and click on Register button, all his/her details will be saved in local storage and he will be redirected to login page.
+![Registration Page](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Registration%20Page.png)
 
 3. Login:
-Once the application is deployed and runs it opens the login page, where we have an option to register if it is a new user. If the user is already registered the user can login with the registered user name and password. We are using local storage to save the registered values and validating that during login.
+Once the application is deployed and runs it opens the login page, where we have an option to register if it is a new user. If the user is already registered the user can login with the registered user name and password. We are using local storage to save the registered values and validating that during login. Once user enters correct email address and password he will be redirected to nutrition page.
+![Login Page](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Login%20Page.png)
 
 4. Nutrition Page:
 Once user has created his account successfully and logged in to the site he will get navigated to Nutrition page. We have provided a search box for the user to check the nutrition values of food item he will enter. Values will be displayed for different nutrients. 
-
+![Nutrition Page](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Nutrition%20Page.png)
 
 Below is the screenshot of HTML and CSS code:
 
@@ -70,9 +72,6 @@ Below is the screenshot of HTML and CSS code:
 **Validation:**
 Validation is implemented on all the pages for providing user friendly interface. 
 Register Page: 
-
-
-
 
 
 **Issues:**

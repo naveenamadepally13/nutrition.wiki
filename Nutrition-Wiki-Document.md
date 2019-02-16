@@ -26,7 +26,7 @@ Bootstrap-4, Angular-7.2.3
 
 ### Introduction:
 
-The Nutrition is an application to display the nutrition values (calories, proteins, sugar content etc.) of any searched food item. The application will first ask user to register and login in to the application withe registered username and password. After login search option is available on the screen to search any food item.Then related nutrition values for that food item are displayed on screen. User can also listen the audio of text which he has entered in the search box.
+The Nutrition is an application to display the nutrition values (calories, proteins, sugar content etc.) of any searched food item. The application will first ask user to register and login in to the application with registered username and password. After login search option is available on the screen to search any food item. Then related nutrition values for that food item are displayed on screen. User can also listen the audio of text which he has entered in the search box.
 
 ### Design/Implementation:
 
@@ -96,7 +96,7 @@ In this component we are asking user to enter valid email address and password t
 
 **Nutrition**: 
 
-In this component we have provided search box to enter the name of food item. Once user enter any food item name and click on search button, we are passing the text to API and fetch the nutrients of food item. Along with that we have provided a feature to listen the text entered in search box. For that we have imported library and passing text value to the speak function which returns the audio of text.
+In this component we have provided search box to enter the name of food item. Once user enter any food item name and click on search button, we are passing the text to API and fetch the nutrients of food item. Along with that we have provided a feature to listen the text entered in search box. For that we have imported library and passing text value to the **speak** function which returns the audio of text.
 ![Nutrition Code](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Nutrition_TS.png)
 
 **Angular Service**:

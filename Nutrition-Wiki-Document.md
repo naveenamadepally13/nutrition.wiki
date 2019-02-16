@@ -45,34 +45,44 @@ In order to create a Angular project we have followed below steps:
 The application is divide into 4 main components:
 1. Header/Footer
 We have created header and footer for the application. Header and footer will be same in all the pages. 
+![Header_Footer](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Header_Footer.png)
 
 2. Register: This is the page where user has to create the account. Once user entered all the required details and click on Register button, all his/her details will be saved in local storage and he will be redirected to login page.
-![Registration Page](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Registration%20Page.png)
+![Register Page](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Registration_Page.png)
 
 3. Login:
 Once the application is deployed and runs it opens the login page, where we have an option to register if it is a new user. If the user is already registered the user can login with the registered user name and password. We are using local storage to save the registered values and validating that during login. Once user enters correct email address and password he will be redirected to nutrition page.
-![Login Page](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Login%20Page.png)
+![Login Page](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Login_Page.png)
 
 4. Nutrition Page:
 Once user has created his account successfully and logged in to the site he will get navigated to Nutrition page. We have provided a search box for the user to check the nutrition values of food item he will enter. Values will be displayed for different nutrients. Along with that we have provided text to speech conversion feature for the user to listen the text he has entered in the search box. Near the search button we have provided 'Play' button which will play the audio of text entered in search box.
-![Nutrition Page](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Nutrition%20Page.png)
+![Nutrition Page](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Nutrition_Page.png)
 
 Below is the screenshot of HTML and CSS code:
-
+![Login HTML](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Login_Page_HTML.png)
+![Login css](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Login_css.png)
+![Header Footer HTML](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Header_Footer_HTML.png)
+![Register HTML](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Register_Page_HTML.png)
+![Register CSS](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Register_css.png)
+![Nutrition HTML](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Nutrition_Page_HTML.png)
+![Nutrition CSS](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Nutrition_css.png)
 
 **Type Script Code:**
 In angular solution we have created different components for each page.
 Register: In this component we are allowing user to create account by providing his information. All the information of the user is stored in local storage. Since in local storage data is stored in the form of key value pair hence we are creating one key value entry for each user. Key will be the email address of the user and all the information of the user (first name, last name, email address and password) are stored as value in JSON format.
+![Register Code](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Register_TS.png)
 
 Login: In this component we are asking user to enter valid email address and password to login to the application. We are validating user's entered email address and password with the values saved in the local storage. While validating we match the keys in local storage with the email address of the user. If we found any key with email address we fetch the value of the key and parse the JSON to check the Password with the one entered by the user. If the information is correct, the user will be navigated to nutrition page.  
+![Login Code](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Login_TS.png)
 
 Nutrition: In this component we have provided search box to enter the name of food item. Once user enter any food item name and click on search button, we are passing the text to API and fetch the nutrients of food item. Along with that we have provided a feature to listen the text entered in search box. For that we have imported library and passing text value to the speak function which in return the audio of text.
+![Nutrition Code](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Nutrition_TS.png)
 
 **Input:**
-
+![Input](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Input.png)
 
 **Output:**
-
+![Output](https://github.com/naveenamadepally13/nutrition/blob/master/Screenshots/Output.png)
 
 **Validation:**
 Validation is implemented on all the pages for providing user friendly interface. 
@@ -83,5 +93,4 @@ Register Page:
 
 
 **Conclusion:**
-
 While working on this assignment we learned HTML5, CSS, Bootstrap, Angular 7.2.3 and Typescript.

@@ -1,4 +1,4 @@
-# Lab 2 Assignment
+# Lab 3 Assignment
 
 ### Team: 3-2
 
